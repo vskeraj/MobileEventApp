@@ -1,0 +1,10 @@
+import type { Request } from "express";
+import type { z } from "zod";
+
+export function validateBody<T extends z.ZodTypeAny>(schema: T, req: Request): z.infer<T> {
+  return schema.parse(req.body);
+}
+
+export function validateParams<T extends z.ZodTypeAny>(schema: T, req: Request): z.infer<T> {
+  return schema.parse(req.params);
+}
