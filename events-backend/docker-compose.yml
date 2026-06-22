@@ -1,7 +1,7 @@
 services:
   postgres:
     image: postgres:16-alpine
-    container_name: events-app-postgres
+    container_name: mobile-event-app-postgres
     restart: unless-stopped
     environment:
       POSTGRES_USER: postgres
